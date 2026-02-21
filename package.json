@@ -1,0 +1,19 @@
+{
+  "name": "langgraph-demo",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "simple": "tsx src/01-simple-graph.ts",
+    "agent": "tsx src/02-agent.ts"
+  },
+  "dependencies": {
+    "@langchain/core": "^1.1.27",
+    "@langchain/langgraph": "^1.1.5",
+    "@langchain/openai": "^1.2.9",
+    "zod": "^3.25.32"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.2",
+    "typescript": "^5.8.2"
+  }
+}
